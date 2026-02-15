@@ -20,6 +20,15 @@ Random Forest Regressor
 
 ## Model Performance
 R² Score: 0.87
+## 📈 Model Performance
+
+
+  | Model  |           | R² Score |
+
+ Linear Regression        : 0.73 |
+ Decision Tree Regressor  : 0.82 |
+ Random Forest Regressor :  0.87 |
+
 
 ## Project Structure
 data/
